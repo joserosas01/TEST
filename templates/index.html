@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Be My Valentine? 💘</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="bg">
+    <div class="glow"></div>
+    <div class="hearts" aria-hidden="true">
+      <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+      <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section class="card" role="region" aria-label="Valentine card">
+      <div class="badge">💌 special delivery</div>
+
+      <h1 class="title">
+        Will you be my <span class="shine">Valentine</span>?
+      </h1>
+
+      <p class="subtitle">
+        I promise cute dates, sweet treats, and a lot of laughs. 🌹
+      </p>
+
+      <div class="photo">
+        <div class="photo-inner">
+          <div class="blob" aria-hidden="true"></div>
+          <div class="avatar" aria-hidden="true">💖</div>
+          <div class="ring" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <form action="/answer" method="POST">
+          <input type="hidden" name="choice" value="yes" />
+          <button class="btn yes" id="yesBtn" type="submit">
+            Yes! 💘
+          </button>
+        </form>
+
+        <button class="btn no" id="noBtn" type="button">
+          No 😶
+        </button>
+      </div>
+
+      <div class="hint" id="hint">
+        (psst… try clicking “No” 😅)
+      </div>
+
+      <div class="footer">
+        <span class="pulse-dot"></span>
+        <span>Made with love</span>
+      </div>
+    </section>
+  </main>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+  <audio id="bg-music" loop>
+    <source src="https://www.dropbox.com/scl/fi/badlblhepjsmya5p3u6ii/Miguel-coffee-Official-Audio.mp3?rlkey=bf25dtvqwtag3knmr24tnw4x6&raw=1" type="audio/mpeg">
+    Your browser does not support the audio element!
+  </audio>
+
+</body>
+</html>

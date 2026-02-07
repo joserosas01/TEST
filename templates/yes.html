@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YAY!! 💞</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body class="yes-page">
+  <div class="bg">
+    <div class="glow"></div>
+  </div>
+
+  <main class="wrap">
+    <section class="card big" role="region" aria-label="Yes page">
+      <div class="badge">✅ confirmed</div>
+
+      <h1 class="title">
+        YAY!! <span class="shine">It’s a date</span> 💞
+      </h1>
+
+      <p class="subtitle">
+        I’m so excited! Get ready for the cutest Valentine’s ever. 🌹🍫
+      </p>
+
+      <div class="big-heart" aria-hidden="true">💗</div>
+
+      <div class="details">
+        <div class="chip">✨ Compliments</div>
+        <div class="chip">🍓 Sweet treats</div>
+        <div class="chip">🎬 Cozy vibes</div>
+        <div class="chip">📸 Cute pics</div>
+      </div>
+
+      <a class="btn yes full" href="/">Replay 💘</a>
+
+      <div class="footer">
+        <span class="pulse-dot"></span>
+        <span>See you soon</span>
+      </div>
+    </section>
+  </main>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+  <script>
+    // Auto confetti when landing on YES page
+    window.dispatchEvent(new CustomEvent("valentine:celebrate"));
+  </script>
+  <audio id="bg-music" loop>
+    <source src="https://www.dropbox.com/scl/fi/badlblhepjsmya5p3u6ii/Miguel-coffee-Official-Audio.mp3?rlkey=bf25dtvqwtag3knmr24tnw4x6&raw=1" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
